@@ -1,7 +1,8 @@
 # DU Map						       	 
-**Supervisor** - > Dr. Daw Nwe Ni Win	
-Group – (5)		       	 
-Group Members   		 
+**Supervisor** - Dr. Daw Nwe Ni Win
+	
+Group – (5)
+Group Members		 
 1. 3CS-4 ( Aung Khant Paing)
 2. 3CS-6 (Hein Htoo Aung)
 3. 3CS-7 (Aye Chan Aung)
