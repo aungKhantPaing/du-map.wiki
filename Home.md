@@ -1,10 +1,5 @@
-# Dagon University
-# Department Of Computer Studies
-# Project Report
-	
-				   		     	 
-Project Title – DU Map						       	 
-Supervisor – Dr. Daw Nwe Ni Win	
+# DU Map						       	 
+**Supervisor** - Dr. Daw Nwe Ni Win	
 Group – (5) 				       	 
 Group Members   		 
 1. 3CS-4 ( Aung Khant Paing)
