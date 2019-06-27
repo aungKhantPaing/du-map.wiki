@@ -7,17 +7,12 @@ Project Title – DU Map
 Supervisor – Dr. Daw Nwe Ni Win	
 Group – (5) 				       	 
 Group Members   		 
-(1) 3CS-4 ( Aung Khant Paing)
-
-(2) 3CS-6 (Hein Htoo Aung)
-
-(3) 3CS-7 (Aye Chan Aung)
-
-(4) 3CS-8 (Khaing Chaw Su)
-
-(5) 3CS-19 (Kaung Myat Thu)
-
-(6) 3CS-24 (Aung Hein Ko Ko)
+1. 3CS-4 ( Aung Khant Paing)
+2. 3CS-6 (Hein Htoo Aung)
+3. 3CS-7 (Aye Chan Aung)
+4. 3CS-8 (Khaing Chaw Su)
+5. 3CS-19 (Kaung Myat Thu)
+6. 3CS-24 (Aung Hein Ko Ko)
 
 Project Description-
 
