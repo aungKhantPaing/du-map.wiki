@@ -14,7 +14,7 @@ Group Members
 (5) 3CS-19 (Kaung Myat Thu)
 (6) 3CS-24 (Aung Hein Ko Ko)
 
-### Project Description-
+Project Description-
 	We are presenting about Dagon University Map, which will help all to get location and information about all of the departments, offices, canteens, streets and roads that are currently using in our university. Besides, we are trying to show the trademarks and nearby shops and canteen around each department as once user points somewhere in the map. 
 	Now, we are collecting data about each department which will be informed on our website. We have been arranging the websites that the home page will extend into their respective web pages according to their department fields. 
  	Programming languages and references we choose to use for this website are 
