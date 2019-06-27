@@ -2,7 +2,7 @@
 **Supervisor** - Dr. Daw Nwe Ni Win
 	
 **Group** – 5
-1. 3CS-4 ( Aung Khant Paing)
+1. 3CS-4 (Aung Khant Paing)
 2. 3CS-6 (Hein Htoo Aung)
 3. 3CS-7 (Aye Chan Aung)
 4. 3CS-8 (Khaing Chaw Su)
